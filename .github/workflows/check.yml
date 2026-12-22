@@ -1,0 +1,36 @@
+# Every formula must be valid Ruby, name only release archives of its own
+# tool on github.com, and carry a SHA-256 for each.
+name: Check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  formulae:
+    name: Formulae
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check every formula
+        run: |
+          status=0
+          for f in Formula/*.rb; do
+            [ -e "$f" ] || continue
+            name=$(basename "$f" .rb)
+            ruby -c "$f" >/dev/null || status=1
+            urls=$(grep -c '^ *url "' "$f")
+            shas=$(grep -cE '^ *sha256 "[0-9a-f]{64}"$' "$f")
+            [ "$urls" -gt 0 ] && [ "$urls" -eq "$shas" ] || { echo "::error file=$f::$urls urls but $shas sha256 lines"; status=1; }
+            if grep '^ *url "' "$f" | grep -vqE "^ *url \"https://github.com/sgnd/$name/releases/download/v[0-9]+\.[0-9]+\.[0-9]+/[A-Za-z0-9_.-]+\"$"; then
+              echo "::error file=$f::a url that is not a release archive of sgnd/$name"; status=1
+            fi
+          done
+          exit $status

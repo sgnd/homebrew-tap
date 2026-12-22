@@ -10,7 +10,7 @@ Homebrew adds this tap by itself the first time. To add it first: `brew tap sgnd
 
 | Formula | Tool |
 |---|---|
-| `kongkow` | Post to Telegram, Mastodon, Bluesky and a folder from the command line ([sgnd/kongkow](https://github.com/sgnd/kongkow)) |
+| `kongkow` | Command-line tool that posts to Telegram, Mastodon, Bluesky and a folder ([sgnd/kongkow](https://github.com/sgnd/kongkow)) |
 
 ## How a formula is made
 

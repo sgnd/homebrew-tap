@@ -1,5 +1,5 @@
 # Written by the release workflow of sgnd/cuwan (scripts/homebrew-formula.sh)
-# from the signed checksums.txt of v1.0.0. Do not edit by hand.
+# from the signed checksums.txt of v1.0.1. Do not edit by hand.
 class Cuwan < Formula
   desc "Local command-line tool for grid trading bots on crypto exchanges"
   homepage "https://github.com/sgnd/cuwan"
@@ -7,23 +7,23 @@ class Cuwan < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/sgnd/cuwan/releases/download/v1.0.0/cuwan_darwin_arm64.tar.gz"
-      sha256 "9f241f60137b3d878cb89fd5d5a2e7b8b2159ea608d625d4295841b1ac655b88"
+      url "https://github.com/sgnd/cuwan/releases/download/v1.0.1/cuwan_darwin_arm64.tar.gz"
+      sha256 "5b751592bb72291a1856df6442c0ea5d2e63cfe0f1313e8928545b2c683af16a"
     end
     on_intel do
-      url "https://github.com/sgnd/cuwan/releases/download/v1.0.0/cuwan_darwin_amd64.tar.gz"
-      sha256 "6845e85eadad262fa5fead2cb87ebda3ac6938ec6c4b9b0178059c0d55909182"
+      url "https://github.com/sgnd/cuwan/releases/download/v1.0.1/cuwan_darwin_amd64.tar.gz"
+      sha256 "9844ee8f7d398774c63b492cd8c7d4d61540eef9ea66f7db773419949afd431d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sgnd/cuwan/releases/download/v1.0.0/cuwan_linux_arm64.tar.gz"
-      sha256 "a30ec9757605eca754888f2e59d5c07bbc2861cbb3d2d446ce632151ed055a0f"
+      url "https://github.com/sgnd/cuwan/releases/download/v1.0.1/cuwan_linux_arm64.tar.gz"
+      sha256 "c55aef160d465eaf169537ec3fcc90af4f69c198b6a9e0a2d6bbc66370f119d1"
     end
     on_intel do
-      url "https://github.com/sgnd/cuwan/releases/download/v1.0.0/cuwan_linux_amd64.tar.gz"
-      sha256 "7d5caa374d64008de8fe9405e74f83dcc93e706a353164488566e749a1a0bac7"
+      url "https://github.com/sgnd/cuwan/releases/download/v1.0.1/cuwan_linux_amd64.tar.gz"
+      sha256 "56a1712627d375134ef1654c76bd661a01cef5787d56bdd82757a44416724d3c"
     end
   end
 

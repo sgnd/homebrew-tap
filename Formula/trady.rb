@@ -1,5 +1,5 @@
 # Written by the release workflow of sgnd/trady (scripts/homebrew-formula.sh)
-# from the checksums.txt of v1.0.0. Do not edit by hand.
+# from the checksums.txt of v1.1.0. Do not edit by hand.
 class Trady < Formula
   desc "Turn long recordings into short captioned clips on your own machine"
   homepage "https://github.com/sgnd/trady"
@@ -7,23 +7,23 @@ class Trady < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/sgnd/trady/releases/download/v1.0.0/trady_darwin_arm64.tar.gz"
-      sha256 "74d50bd9d0fcdf5a9900986bb72442de313310fcb5f0bc0c4ee8dd7e3dde1e27"
+      url "https://github.com/sgnd/trady/releases/download/v1.1.0/trady_darwin_arm64.tar.gz"
+      sha256 "28b1f18e510bbd7dfaf1d2b4dd1e5716c54f9f5be9b159de53928204e6946557"
     end
     on_intel do
-      url "https://github.com/sgnd/trady/releases/download/v1.0.0/trady_darwin_amd64.tar.gz"
-      sha256 "cb94ba65461f56ec6327eb3e51659ad58cf933113b7f730b4251287c5ddbb8a2"
+      url "https://github.com/sgnd/trady/releases/download/v1.1.0/trady_darwin_amd64.tar.gz"
+      sha256 "76ba70e1ba6490229c302d77bf9141721cfe55a5f78f4fdc67f2a28fddea080d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sgnd/trady/releases/download/v1.0.0/trady_linux_arm64.tar.gz"
-      sha256 "eab2dba8cac222dfaba1d334a06dd222a632dfdf5cefd48a401656691cba2bfc"
+      url "https://github.com/sgnd/trady/releases/download/v1.1.0/trady_linux_arm64.tar.gz"
+      sha256 "073f1004048218562d469b5329bcc56899fa6ea1aa69521c085abd70c9b1aaf2"
     end
     on_intel do
-      url "https://github.com/sgnd/trady/releases/download/v1.0.0/trady_linux_amd64.tar.gz"
-      sha256 "d2d6833d3a715b38ce9aa5732c3d8cf76b919ad30e6e0d094548e16bc9d47173"
+      url "https://github.com/sgnd/trady/releases/download/v1.1.0/trady_linux_amd64.tar.gz"
+      sha256 "2d493fde0de0fce199394f3bdf01405569156ccf8af749170dac70067b5c75a4"
     end
   end
 

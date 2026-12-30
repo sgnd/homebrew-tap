@@ -1,5 +1,5 @@
 # Written by the release workflow of sgnd/kongkow (scripts/homebrew-formula.sh)
-# from the signed checksums.txt of v1.1.0. Do not edit by hand.
+# from the signed checksums.txt of v1.2.0. Do not edit by hand.
 class Kongkow < Formula
   desc "Command-line tool that posts to Telegram, Mastodon, Bluesky and a folder"
   homepage "https://github.com/sgnd/kongkow"
@@ -7,23 +7,23 @@ class Kongkow < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/sgnd/kongkow/releases/download/v1.1.0/kongkow_darwin_arm64.tar.gz"
-      sha256 "8b237e86c8968d9f86fecc36ce56d0d32ac11aa68dab102570379f8f3542df73"
+      url "https://github.com/sgnd/kongkow/releases/download/v1.2.0/kongkow_darwin_arm64.tar.gz"
+      sha256 "cf83668b768e92f236ee164e7d03f1bdec6bd9373e66139d9e1a22bc2b296aa0"
     end
     on_intel do
-      url "https://github.com/sgnd/kongkow/releases/download/v1.1.0/kongkow_darwin_amd64.tar.gz"
-      sha256 "bde15094b1d2dca7fe01daae7d45d5067ef75cc2c78d036642bb383ca214ef79"
+      url "https://github.com/sgnd/kongkow/releases/download/v1.2.0/kongkow_darwin_amd64.tar.gz"
+      sha256 "153576ce9c71780fcda7b749944382f9e6c88b242f5d27dc4dd3a22700cde42f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sgnd/kongkow/releases/download/v1.1.0/kongkow_linux_arm64.tar.gz"
-      sha256 "c9d66f37b542ae7ddd0d142c722deafe84bfb39d68550dffee9876342a28d1cf"
+      url "https://github.com/sgnd/kongkow/releases/download/v1.2.0/kongkow_linux_arm64.tar.gz"
+      sha256 "5db0ce418b02c2decb839a6c137713787808de5ac6cd26435d705ceb987fae8a"
     end
     on_intel do
-      url "https://github.com/sgnd/kongkow/releases/download/v1.1.0/kongkow_linux_amd64.tar.gz"
-      sha256 "2b9af1f335ee4100d07e4cc349cc3c8e782f50a2086b63c4afc68dc3beb98554"
+      url "https://github.com/sgnd/kongkow/releases/download/v1.2.0/kongkow_linux_amd64.tar.gz"
+      sha256 "cdd0178ff5ee35ce7a453da7da5b38f44003d1082edb1ece102405c02f70b33e"
     end
   end
 

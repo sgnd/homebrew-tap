@@ -1,5 +1,5 @@
 # Written by the release workflow of sgnd/toolips (scripts/homebrew-formula.sh)
-# from the signed checksums.txt of v1.5.1. Do not edit by hand.
+# from the signed checksums.txt of v1.5.2. Do not edit by hand.
 class Toolips < Formula
   desc "Command-line tool for PDF, image, QR code and TLS work on your own computer"
   homepage "https://github.com/sgnd/toolips"
@@ -7,23 +7,23 @@ class Toolips < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/sgnd/toolips/releases/download/v1.5.1/toolips_darwin_arm64.tar.gz"
-      sha256 "8f77c758900d705261e1189350cdaafd33c8974a06c6e6d70152a36436fffdae"
+      url "https://github.com/sgnd/toolips/releases/download/v1.5.2/toolips_darwin_arm64.tar.gz"
+      sha256 "044ff2d4cb4cb8bb89627e5e8c6e28f6260f579aa5cb6c8d5e51284b6aa8a3c9"
     end
     on_intel do
-      url "https://github.com/sgnd/toolips/releases/download/v1.5.1/toolips_darwin_amd64.tar.gz"
-      sha256 "8131fd6e09d0edf4671cb48e081f827da269a3c921098dbbdf918dd073f6ee92"
+      url "https://github.com/sgnd/toolips/releases/download/v1.5.2/toolips_darwin_amd64.tar.gz"
+      sha256 "de44f66493618c80a137a4041cf212b9b4e55187ec623605a55be38eb354a74c"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/sgnd/toolips/releases/download/v1.5.1/toolips_linux_arm64.tar.gz"
-      sha256 "caadc4d08cee25f0389f61f00095380863455667c6e16104d140a50351974eba"
+      url "https://github.com/sgnd/toolips/releases/download/v1.5.2/toolips_linux_arm64.tar.gz"
+      sha256 "a0285c5ba841806e5e137bfb127817e87a9219235f1ae455ef56236489c87c56"
     end
     on_intel do
-      url "https://github.com/sgnd/toolips/releases/download/v1.5.1/toolips_linux_amd64.tar.gz"
-      sha256 "53c7559fa3307d27890e2855958f742a87e4e9692775b9cef5f406d32e8793ed"
+      url "https://github.com/sgnd/toolips/releases/download/v1.5.2/toolips_linux_amd64.tar.gz"
+      sha256 "fde014ecb04546c14bf0399115817332b508fe763ac35f859176aa0a75fb437d"
     end
   end
 
